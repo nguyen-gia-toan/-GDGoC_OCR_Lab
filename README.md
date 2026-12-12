@@ -75,7 +75,6 @@ Xây dựng API `POST /ocr` cho phép client gửi lên một file ảnh có ch�
 
 1. Cài thư viện:
    ```bash
-   cd ocr-lab-api
    npm install
    ```
 2. Tạo file `.env` từ `.env.example` và điền `OCR_API_KEY` (đăng ký miễn phí tại [ocr.space/ocrapi](https://ocr.space/ocrapi)):
